@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwick Labyrinth — a lantern-keeper maze</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #0d0a1c;
+    font-family: system-ui, sans-serif;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh;
+    background: radial-gradient(1100px 620px at 50% 18%, #2a1b4a 0%, #0d0a1c 68%);
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+  }
+  .fallback {
+    color: #f3e5c3; text-align: center; padding: 2rem;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Emberwick Labyrinth maze game">
+  <p class="fallback">Emberwick Labyrinth needs a browser with canvas support.
+  Move with WASD or the arrow keys, or click a corridor to auto-walk.
+  Find brass keys, open iron gates, and reach the glowing EXIT before the lantern oil runs out.</p>
+</canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
